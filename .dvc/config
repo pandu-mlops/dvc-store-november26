@@ -1,0 +1,4 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = S3://dvc-store-november26/store
